@@ -1,2 +1,13 @@
 # n50_booster
-Script to boost the N50 length of a genome assembly (archived, no longer developed)
+
+A Perl script that tries to boost the N50 length of a genome assembly.
+
+Originally written by Keith Bradnam and hosted on the Korf Lab website
+(UC Davis). The original page is gone, so this copy was recovered from
+the Internet Archive and is kept here for reference. It is not under
+active development.
+
+`n50_booster.pl` uses the `FAlite.pm` module, which is included here.
+
+Background: [https://acgt.me/posts/a-new-tool-to-boost-the-n50-length-of-your-genome-assembly](A new tool to boost the N50 length of your genome assembly)
+
