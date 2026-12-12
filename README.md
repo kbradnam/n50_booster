@@ -9,5 +9,5 @@ active development.
 
 `n50_booster.pl` uses the `FAlite.pm` module, which is included here.
 
-Background: [https://acgt.me/posts/a-new-tool-to-boost-the-n50-length-of-your-genome-assembly](A new tool to boost the N50 length of your genome assembly)
+Background: [A new tool to boost the N50 length of your genome assembly](https://acgt.me/posts/a-new-tool-to-boost-the-n50-length-of-your-genome-assembly)
 
